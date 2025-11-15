@@ -1,0 +1,7 @@
+RecordID	VesselID	VesselType	Flag	LastPort	RecentBehavior	WeatherOK	OSINT48h	Zone	DayUTC	TimeBlockUTC	MinSepNM	DurationMin
+R1	PH_Trawler_302	Trawler	PH	Manila	Loitering	Y	Y	EEZ:Philippines	2025-06-10	1200-1500Z	0.8	22
+R2	ID_Reefer_417	ReeferCarrier	ID	Bitung	Transit	Y	Y	EEZ:Philippines	2025-06-10	1200-1500Z	0.9	20
+R3	VN_Trawler_518	Trawler	VN	DaNang	Loitering	Y	Y	EEZ:Vietnam	2025-06-11	0300-0600Z	0.6	18
+R4	PA_Reefer_901	ReeferCarrier	PA	Colon	Transit	Y	Y	EEZ:Vietnam	2025-06-11	0300-0600Z	0.7	17
+R5	CN_SquidJigger_221	SquidJigger	CN	Zhoushan	Fishing	Y	Y	HighSeas:SouthChinaSea	2025-06-12	0600-0900Z	0.7	26
+R6	PA_Reefer_773	ReeferCarrier	PA	Balboa	Transit	Y	Y	HighSeas:SouthChinaSea	2025-06-12	0600-0900Z	0.9	25
